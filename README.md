@@ -23,20 +23,24 @@
 
 ## Project Overview
 
-> This project is a web-based Restaurant Management System developed using React for the frontend and Golang for the backend.
-> It allows restaurant staff to manage menus, process customer orders, and generate bills efficiently.
-> Customers can browse food items, add them to the cart, and place orders بسهولة.
-> The system also includes role-based access for admins and staff.
-> The main goal is to digitize restaurant operations and improve efficiency and user experience.
+What is it? A Typing Speed Tester application that measures words per minute (WPM)
+Problem Solved: Helps users improve typing speed and accuracy with real-time feedback
+Who Can Use It? Students, professionals, and typing enthusiasts
+
+
 
 ---
 
 ## Objectives
 
-* Build a responsive React application
-* Implement real-world features (menu, cart, orders, etc.)
-* Understand frontend-backend integration
-* Apply clean UI/UX design principles
+* Real-time typing speed calculation (WPM and accuracy)
+* Add/select different text passages for practice
+* Edit difficulty levels and passage content
+* Delete saved sessions or passages
+* Track typing accuracy percentage
+* LocalStorage support for saved statistics
+
+
 
 ---
 
@@ -73,10 +77,7 @@
 ## Screens / Modules
 
 * Home Page
-* Menu Page
-* Cart / Order Page
-* Admin Dashboard
-* Reports Section
+
 
 ---
 
@@ -116,6 +117,7 @@ typing-speed-tester/
 
 
 ---
+```
 
 ## GitHub & Live Demo
 
@@ -127,8 +129,7 @@ typing-speed-tester/
 ## Testing
 
 * Tested UI responsiveness on different screen sizes (mobile, tablet, desktop)
-* Verified API responses using Postman
-* Checked edge cases (empty cart, invalid input, login errors)
+
 
 ---
 
@@ -146,8 +147,7 @@ typing-speed-tester/
 
 * Add online payment integration (eSewa/Khalti)
 * Improve UI/UX design with animations
-* Add real-time order tracking
-* Implement notification system for orders
+
 
 ---
 
