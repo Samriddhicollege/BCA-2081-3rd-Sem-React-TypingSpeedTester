@@ -16,8 +16,8 @@
 ## Instructor Information
 
 * **Instructor Name:** Mr. Dipak Shrestha
-* **Course Title:** React Development / Full Stack Development
-* **College Name:** XYZ International College
+* **Course Title:** React Development 
+* **College Name:** samriddhi College
 
 ---
 
@@ -47,10 +47,6 @@
 * React.js
 * HTML, CSS, JavaScript
 * Tailwind CSS
-
-### Backend (if applicable)
-
-* Golang (Gin Framework)
 
 ### Database
 
@@ -88,7 +84,7 @@
 
 ```bash
 # Clone repository
-git clone https://github.com/johndoe/rms-project.git
+git clone https://github.com/Samriddhicollege/BCA-2081-3rd-Sem-React-TypingSpeedTester.git
 
 # Go to project folder
 cd rms-project
@@ -123,8 +119,8 @@ typing-speed-tester/
 
 ## GitHub & Live Demo
 
-* **GitHub Repository:** https://github.com/johndoe/rms-project
-* **Live URL (if deployed):** https://rms-demo.netlify.app
+* **GitHub Repository:** https://github.com/Samriddhicollege/BCA-2081-3rd-Sem-React-TypingSpeedTester.git
+* **Live URL (if deployed):** https://my-project-beta-hazel-37.vercel.app/
 
 ---
 
