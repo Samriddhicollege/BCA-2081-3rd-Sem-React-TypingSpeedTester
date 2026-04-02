@@ -1,6 +1,6 @@
 ## Project Title
 
-> *Smart Restaurant Management System (RMS) with React Frontend*
+> *Typing Speed Tester*
 
 ---
 
